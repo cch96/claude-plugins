@@ -1,0 +1,27 @@
+{
+  "name": "vibe-coding-tools",
+  "owner": {
+    "name": "caichenghang",
+    "email": "hangc123@outlook.com"
+  },
+  "metadata": {
+    "description": "AI 辅助编程工具集，包含 Vibe Coding 规范和 Skill 编写指南",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "vibe-coding",
+      "source": "./plugins/vibe-coding",
+      "description": "AI辅助编程规范。代码组织、架构设计、重构、测试、文档规范。",
+      "version": "1.0.0",
+      "keywords": ["vibe-coding", "ai-coding", "architecture", "testing"]
+    },
+    {
+      "name": "skill-authoring",
+      "source": "./plugins/skill-authoring",
+      "description": "Skill 编写规范。如何创建高质量的 Claude Code Skill。",
+      "version": "1.0.0",
+      "keywords": ["skill", "authoring", "claude-code"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "vibe-coding",
+  "version": "1.0.0",
+  "description": "AI辅助编程规范。代码组织、架构设计、重构、测试、文档规范。",
+  "keywords": ["vibe-coding", "ai-coding", "architecture", "testing"],
+  "skills": "./skills/"
+}

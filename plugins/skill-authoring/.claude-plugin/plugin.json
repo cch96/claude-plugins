@@ -1,0 +1,7 @@
+{
+  "name": "skill-authoring",
+  "version": "1.0.0",
+  "description": "Skill 编写规范。如何创建高质量的 Claude Code Skill。",
+  "keywords": ["skill", "authoring", "claude-code"],
+  "skills": "./skills/"
+}
